@@ -1,29 +1,56 @@
-# Frontend folders
-frontend/node_modules/
-frontend/dist/
-frontend/.vite/
-
-# Backend Python folders
-backend/__pycache__/
-backend/.pytest_cache/
-
-# Python virtual environment
-venv/
-
-# TypeScript build output
-*.tsbuildinfo
-
-# Model and dataset files
-*.pkl
-*.pt
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
 *.h5
-*.onnx
+*.pkl
 *.joblib
-*.csv
-assets/
-backend/data/
-backend/ml/__pycache__/
 
-# OS / Editor files
+# Virtual environment
+venv/
+.env/
+*.env
+
+# Jupyter + logs
+*.ipynb_checkpoint
+logs/
+log.txt
+
+# ML Large Files
+*.csv
+*.xlsx
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.zip
+*.tar
+*.pt
+*.pth
+*.onnx
+*.sav
+
+# If you want to include dataset manually, create a folder and ignore it:
+data/
+datasets/
+
+# ---- Node / React ----
+node_modules/
+dist/
+build/
+.next/
+out/
+bun.lockb
+
+# Vite
+*.local
+
+# ---- OS / IDE ----
 .DS_Store
-*.log
+Thumbs.db
+
+# ---- Generated Files ----
+allfiles.txt

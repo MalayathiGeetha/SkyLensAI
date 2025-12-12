@@ -1,0 +1,29 @@
+# Frontend folders
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Backend Python folders
+backend/__pycache__/
+backend/.pytest_cache/
+
+# Python virtual environment
+venv/
+
+# TypeScript build output
+*.tsbuildinfo
+
+# Model and dataset files
+*.pkl
+*.pt
+*.h5
+*.onnx
+*.joblib
+*.csv
+assets/
+backend/data/
+backend/ml/__pycache__/
+
+# OS / Editor files
+.DS_Store
+*.log
